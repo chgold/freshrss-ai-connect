@@ -1,0 +1,13 @@
+{
+  "name": "freshrss-ai-connect",
+  "version": "1.0.0",
+  "description": "FreshRSS AI Connect — RSS reader tools: subscriptions, unread counts, stream contents, tags, mark read/unread, star/unstar. Servio Protocol sidecar over the FreshRSS Google Reader API.",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "keywords": ["freshrss", "rss", "feeds", "reader", "ai", "mcp", "servio"],
+  "author": "Gold Technology",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/chgold/freshrss-ai-connect.git" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+}
